@@ -13,7 +13,7 @@ $ganadorReciente = $_GET['ganador'] ?? null;
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ruleta de Decisiones para Daniela</title>
+    <title>Ruleta de Decisiones</title>
     
     <style>
         body {
@@ -160,7 +160,7 @@ $ganadorReciente = $_GET['ganador'] ?? null;
 </head>
 <body>
     <div class="contenedor">
-        <h1>Ruleta de Decisiones</h1>
+        <h1>Ruleta de Decisiones para Daniela</h1>
 
         <?php if ($ganadorReciente): ?>
             <div class="ganador-banner">Resultado: <?= htmlspecialchars($ganadorReciente) ?></div>
