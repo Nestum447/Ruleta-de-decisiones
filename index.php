@@ -14,6 +14,8 @@ $ganadorReciente = $_GET['ganador'] ?? null;
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ruleta de Decisiones</title>
+    <title>Para Daniela</title>
+    
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
