@@ -13,8 +13,7 @@ $ganadorReciente = $_GET['ganador'] ?? null;
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ruleta de Decisiones</title>
-    <title>Para Daniela</title>
+    <title>Ruleta de Decisiones para Daniela</title>
     
     <style>
         body {
